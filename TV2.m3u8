@@ -246,10 +246,6 @@ https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 
 #EXTINF:-1 tvg-id="0406" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes 🇺🇸",beIN SPORTS XTRA en Español 🇺🇸 (Op. 2)
 #EXTVLCOPT:network-caching=1000
-https://aegis-cloudfront-1.tubi.video/01f6c149-449b-4248-8bda-2278799205ec/playlist.m3u8
-
-#EXTINF:-1 tvg-id="0406" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes 🇺🇸",beIN SPORTS XTRA en Español 🇺🇸 (Op. 3)
-#EXTVLCOPT:network-caching=1000
 https://bein-esp-xumo.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="C5N.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHc5n.png?raw=true" group-title="Noticias 🇦🇷",C5N 🇦🇷 (Op. 1)
