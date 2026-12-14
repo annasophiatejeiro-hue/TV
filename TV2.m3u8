@@ -2252,13 +2252,13 @@ https://lotus.stingray.com/manifest/ose-115ads-montreal/webapp/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHitList.us" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música 🇨🇦",Stingray Hit List 🇨🇦
 https://lotus.stingray.com/manifest/ose-107ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="StingrayNothinBut90s.us" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
+#EXTINF:-1 tvg-id="USBD35000149S" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
 https://lotus.stingray.com/manifest/ose-142ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="StingrayPopAdult.us" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Música 🇨🇦",Stingray Pop Adult 🇨🇦
 https://lotus.stingray.com/manifest/ose-104ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="StingrayRememberThe80s.us" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇨🇦",Stingray Remember the 80s 🇨🇦
+#EXTINF:-1 tvg-id="USBD3300022QK" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇨🇦",Stingray Remember the 80s 🇨🇦
 https://lotus.stingray.com/manifest/ose-128ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="69c3c6c912e978ee49277dc7" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-60s-uk.png?raw=true" group-title="Música 🇬🇧",That's 60s 🇬🇧 
@@ -2294,9 +2294,6 @@ https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 
 #EXTINF:-1 tvg-id="VevoLatino.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-latino-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo Latino 🇺🇸
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
-
-##EXTINF:-1 tvg-id="VevoRock.us" tvg-logo="https://i.imgur.com/H1Aap4E.png" group-title="Vevo 🇺🇸",Vevo Retro Rock 🇺🇸
-#https://amg00056-vevotv-vevoretrorockau-samsungnz-nog2o.amagi.tv/playlist/amg00056-vevotv-vevoretrorockau-samsungnz/playlist.m3u8
 
 ###### STREAM DE RADIOS ######
 
