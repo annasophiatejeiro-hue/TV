@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml;https://www.open-epg.com/files/unitedstates.xml;https://www.open-epg.com/files/brazil.xml;https://www.open-epg.com/files/spain.xml;https://www.open-epg.com/files/chile.xml;https://www.open-epg.com/files/colombia.xml;https://www.open-epg.com/files/mexico.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://www.open-epg.com/files/canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz;https://epg.programadorx.cl/mdiaz/gratis.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml;https://iptv-epg.org/files/epg-ar.xml;https://iptv-epg.org/files/epg-br.xml;https://iptv-epg.org/files/epg-cl.xml;https://iptv-epg.org/files/epg-co.xml;https://iptv-epg.org/files/epg-mx.xml;https://iptv-epg.org/files/epg-us.xml;https://epg.pw/xmltv/epg_GB.xml;https://epg.lat/files/us.xml.gz"
+#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml;https://www.open-epg.com/files/unitedstates.xml;https://www.open-epg.com/files/brazil.xml;https://www.open-epg.com/files/spain.xml;https://www.open-epg.com/files/chile.xml;https://www.open-epg.com/files/colombia.xml;https://www.open-epg.com/files/canada.xml;https://www.open-epg.com/files/mexico.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://www.open-epg.com/files/canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz;https://epg.programadorx.cl/mdiaz/gratis.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml;https://iptv-epg.org/files/epg-ar.xml;https://iptv-epg.org/files/epg-br.xml;https://iptv-epg.org/files/epg-ca.xml;https://iptv-epg.org/files/epg-cl.xml;https://iptv-epg.org/files/epg-co.xml;https://iptv-epg.org/files/epg-mx.xml;https://iptv-epg.org/files/epg-us.xml;https://epg.pw/xmltv/epg_GB.xml;https://epg.pw/xmltv/epg_US.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml" refresh="3600"
 
 ###### SÓLO PARA USO PERSONAL ######
 
@@ -105,12 +105,12 @@ http://181.209.38.115:8000/play/a00s/index.m3u8
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 5)
 http://138.121.114.91:8001/play/a064/index.m3u8
 
-#EXTINF:-1 tvg-id="AMC.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇧🇷",AMC 🇧🇷 
-#EXTVLCOPT:network-caching=1000
-http://170.83.49.66:8083/AMCHD/index.m3u8
+##EXTINF:-1 tvg-id="AMC.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇧🇷",AMC 🇧🇷 
+##EXTVLCOPT:network-caching=1000
+#http://170.83.49.66:8083/AMCHD/index.m3u8
 
-#EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇺🇸",AMC 🇺🇸 
-https://tvsen6.aynaott.com/amc/index.m3u8
+##EXTINF:-1 tvg-id="AMC.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇺🇸",AMC 🇺🇸 
+#https://tvsen6.aynaott.com/amc/index.m3u8
 
 #EXTINF:-1 tvg-id="0619" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/amc-series-lam.png?raw=true" group-title="Series 🌎",AMC Series 🌎 (Op. 1)
 http://190.7.19.206:8098/play/a0mt/index.m3u8
@@ -417,19 +417,19 @@ https://g5.vxral-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-10004
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090577&extension=ts
 
-#EXTINF:-1 tvg-id="CNN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 1)
+#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 1)
 http://181.209.38.115:8000/play/a004/index.m3u8
 
-#EXTINF:-1 tvg-id="CNN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 2)
+#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 2)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:-1 tvg-id="CNN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 3)
+#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 3)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/CNN_ESPANOL/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DCNN_ESPANOL_stream_di&_cdn_session=3534428829&_cdn_token=9e7ae6b8e5299c9cfb2e5aabb223b96fa4a5720c
 
-#EXTINF:-1 tvg-id="CNN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 4)
+#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 4)
 http://181.209.37.74:8001/play/a093/index.m3u8?token=miguel2026
 
-#EXTINF:-1 tvg-id="CNN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 5)
+#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 5)
 http://138.121.113.213:8001/play/a093
 
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/cnn-brasil-br.png?raw=true" group-title="Noticias 🇧🇷",CNN 🇧🇷 (Op. 1)
@@ -642,6 +642,9 @@ http://181.78.82.130:8000/play/a0r4/index.m3u8
 #EXTINF:-1 tvg-id="1432" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports2-lam.png?raw=true" group-title="Deportes 🌎",DSports 2 🌎 (Op. 3)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/dsports2/playlist.m3u8
+
+#EXTINF:-1 tvg-id="1432" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports2-lam.png?raw=true" group-title="Deportes 🌎",DSports 2 🌎 (Op. 4)
+http://201.240.104.137:8000/play/dtv2/index.m3u8
 
 #EXTINF:-1 tvg-id="0433" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-plus-lam.png?raw=true" group-title="Deportes 🌎",DSports + 🌎 (Op. 1)
 #EXTVLCOPT:http-reconnect=true
@@ -1016,13 +1019,16 @@ http://138.121.114.91:8001/play/a086/index.m3u8
 
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium 🇦🇷 (Op. 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/telemundo.stream/playlist.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/C-DatamF1536ZZZ/ESPN_Premium_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 1)
 http://181.78.197.59:8000/play/a09l/index.m3u8
 
 #EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 2)
-http://181.225.96.99:8000/play/a06q/index.m3u8?fbclid=IwdGRzaAVRskhjbGNrBVGyP2V4dG4DYWVtAjExAHBkb2YFc3J0YwZhcHBfaWQMMzUwNjg1NTMxNzI4AAEfbpByfyuOd3vBdTmrZluCGMzajW8SQvwNDt7Ume7svP26r32CWACR2Wkx2HQ_aem_pJX8ZCA5OqRR45ch-lQgDg&sfnsn=scwspmo
+http://181.225.96.99:8000/play/a06q/index.m3u8
+
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 3)
+http://191.52.214.129:8000/play/a08e/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports 1 🇦🇷 (Op. 1)
 http://45.188.229.33:8000/play/a1dh/index.m3u8?hls
@@ -2235,25 +2241,31 @@ http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/online-24-7_720
 #EXTINF:-1 tvg-id="0538" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/cinecity.net/logos/musica/CHclaromusica.png?raw=true" group-title="Música 🌎",Claro Música 🌎
 http://45.167.1.136:8000/play/a02o
 
-#EXTINF:-1 tvg-id="0501" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-iconcerts-es.png?raw=true" group-title="Música 🇨🇦",Stingray iConcerts 🇨🇦 
+#EXTINF:-1 tvg-id="0501" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/stingray-iconcerts-es.png?raw=true" group-title="Música 🇺🇸",Stingray iConcerts 🇺🇸
 https://dash4.antik.sk/live/test_stingray_iconcerts_hd_hevc50/playlist.m3u8
 
-#EXTINF:-1 tvg-id="StingrayClassicRock.us" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Música 🇨🇦",Stingray Classic Rock 🇨🇦
+#EXTINF:-1 tvg-id="StingrayClassicRock.ca" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/StingrayClassicRock.ca.png" group-title="Música 🇨🇦",Stingray Classic Rock 🇨🇦
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayClassicRock.us" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Música 🇺🇸",Stingray Classic Rock 🇺🇸
 https://lotus.stingray.com/manifest/ose-101ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="StingrayFlashback70s.us" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Música 🇨🇦",Stingray Flashback 70's 🇨🇦
+#EXTINF:-1 tvg-id="StingrayEverything80s.ca" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/StingrayEverything80s.ca.png" group-title="Música 🇨🇦",Stingray Everything '80s 🇨🇦
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="StingrayFlashback70s.us" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Música 🇺🇸",Stingray Flashback 70's 🇺🇸
 https://lotus.stingray.com/manifest/ose-115ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="StingrayHitList.us" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música 🇨🇦",Stingray Hit List 🇨🇦
+#EXTINF:-1 tvg-id="StingrayHitList.us" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música 🇺🇸",Stingray Hit List 🇺🇸
 https://lotus.stingray.com/manifest/ose-107ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="Stingray Nothin' But 90s" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
+#EXTINF:-1 tvg-id="Stingray Nothin' But 90s" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇺🇸",Stingray Nothin' But 90s 🇺🇸
 https://lotus.stingray.com/manifest/ose-142ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="StingrayPopAdult.us" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Música 🇨🇦",Stingray Pop Adult 🇨🇦
+#EXTINF:-1 tvg-id="StingrayPopAdult.us" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Música 🇺🇸",Stingray Pop Adult 🇺🇸
 https://lotus.stingray.com/manifest/ose-104ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="Stingray Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇨🇦",Stingray Remember the 80s 🇨🇦
+#EXTINF:-1 tvg-id="Stingray Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇺🇸",Stingray Remember the 80s 🇺🇸
 https://lotus.stingray.com/manifest/ose-128ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="69c3c6c912e978ee49277dc7" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-60s-uk.png?raw=true" group-title="Música 🇬🇧",That's 60s 🇬🇧 
@@ -2262,10 +2274,13 @@ https://jmp2.uk/plu-69c3c6c912e978ee49277dc7.m3u8
 #EXTINF:-1 tvg-id="64c37e710e086a0009e824ab" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-70s-uk.png?raw=true" group-title="Música 🇬🇧",That's 70s 🇬🇧 
 https://lightning-now70s-samsungnz.amagi.tv:443/playlist720p.m3u8
 #https://jmp2.uk/plu-64c37e710e086a0009e824ab.m3u8
+#https://lightning-now70s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now70s-rakuten/CDN/playlist.m3u8
 
 #EXTINF:-1 tvg-id="that's 80s" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-80s-uk.png?raw=true" group-title="Música 🇬🇧",That's 80s 🇬🇧 
 https://lightning-now80s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now80s-rakuten/CDN/playlist.m3u8
 #https://jmp2.uk/plu-6490254fd2c47c00083a5743.m3u8
+#https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-lightning-now80s-samsunguk/playlist.m3u8
 
 #EXTINF:-1 tvg-id="660c209e19ca71000846cf38" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork-negative/37f099f3-5247-4ed5-ba94-22058d027acf-width308-quality90.png" group-title="Música 🇬🇧",That's 90s00s 🇬🇧
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
@@ -2274,21 +2289,26 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist/amg0
 #EXTINF:-1 tvg-id="that's ROCK" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-rock-uk.png?raw=true" group-title="Música 🇬🇧",That's Rock 🇬🇧 
 https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning-now90s-rakuten/CDN/playlist.m3u8
 #https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8
+#https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 
-#EXTINF:-1 tvg-id="Vevo2K.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-2k-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo 2K 🇺🇸
+#EXTINF:-1 tvg-id="Vevo2K.us" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo 2K 🇺🇸
 https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
 
-#EXTINF:-1 tvg-id="Vevo70s.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-70s-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo '70s 🇺🇸
+#EXTINF:-1 tvg-id="Vevo70s.us" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '70s 🇺🇸
 https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
 
-#EXTINF:-1 tvg-id="Vevo80s.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-80s-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo '80s 🇺🇸
+#EXTINF:-1 tvg-id="Vevo80s.us" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '80s 🇺🇸
 https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
 
-#EXTINF:-1 tvg-id="Vevo90s.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-90s-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo '90s 🇺🇸
+#EXTINF:-1 tvg-id="Vevo90s.us" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '90s 🇺🇸
 https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 
-#EXTINF:-1 tvg-id="Vevo Latino" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/misc/vod/vevo-latino-vod.png?raw=true" group-title="Vevo 🇺🇸",Vevo Latino 🇺🇸
+#EXTINF:-1 tvg-id="64d161c93c785e0008df575e" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Íconos Latinos 🇺🇸
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
+#https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
+
+#EXTINF:-1 tvg-id="61d4b38226b8a50007fe03a6" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Retro Rock
+https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
 
 ###### STREAM DE RADIOS ######
 
