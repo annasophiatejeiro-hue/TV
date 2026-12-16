@@ -194,6 +194,14 @@ http://170.83.16.50/ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/animal-planet-ar.png?raw=true" group-title="Documentales 🇺🇸",Animal Planet 🇺🇸 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
+#EXTINF:-1 tvg-id="ar0017" tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png" group-title="Noticias 🇦🇷", AR|12 🇦🇷 (Op. 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/InformacionPeriodistica.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ar0017" tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png" group-title="Noticias 🇦🇷", AR|12 🇦🇷 (Op. 2)
+https://nameless-resonance-f644.javimarki.workers.dev/3
+#http://190.7.19.197:9000/play/a00o/index.m3u8
+
 #EXTINF:-1 tvg-id="AXN.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/axn-ar.png?raw=true" group-title="General 🇦🇷",AXN 🇦🇷 (Op. 1)
 http://190.7.19.197:9000/play/a00b/index.m3u8
 
@@ -2250,13 +2258,17 @@ https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="StingrayClassicRock.us" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Música 🇺🇸",Stingray Classic Rock 🇺🇸
 https://lotus.stingray.com/manifest/ose-101ads-montreal/webapp/master.m3u8
 
+#EXTINF:-1 tvg-id="CABD1200026VA" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/StingrayEverything80s.ca.png" group-title="Música 🇨🇦",Stingray Everything 80s 🇨🇦
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#https://jmp2.uk/stvp-CABD1200026VA
+
 #EXTINF:-1 tvg-id="StingrayFlashback70s.us" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Música 🇺🇸",Stingray Flashback 70's 🇺🇸
 https://lotus.stingray.com/manifest/ose-115ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="StingrayHitList.us" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música 🇺🇸",Stingray Hit List 🇺🇸
 https://lotus.stingray.com/manifest/ose-107ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="CABD1200033B1" tvg-chno="4469" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200033B1_20260421T141026SQUARE.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
+#EXTINF:-1 tvg-id="CABD1200033B1" tvg-chno="4469" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
 https://jmp2.uk/stvp-CABD1200033B1
 
 #EXTINF:-1 tvg-id="Stingray Nothin' But 90s" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇺🇸",Stingray Nothin' But 90s 🇺🇸
@@ -2264,10 +2276,6 @@ https://lotus.stingray.com/manifest/ose-142ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="StingrayPopAdult.us" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Música 🇺🇸",Stingray Pop Adult 🇺🇸
 https://lotus.stingray.com/manifest/ose-104ads-montreal/webapp/master.m3u8
-
-#EXTINF:-1 tvg-id="CABD1200026VA" tvg-logo="https://raw.githubusercontent.com/AeonCoreX-Lab/streamx-iptv-data/main/logos/ca/StingrayEverything80s.ca.png" group-title="Música 🇨🇦",Stingray Remember The '80s 🇨🇦
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#https://jmp2.uk/stvp-CABD1200026VA
 
 #EXTINF:-1 tvg-id="Stingray Remember the 80s" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇺🇸",Stingray Remember the 80s 🇺🇸
 https://lotus.stingray.com/manifest/ose-128ads-montreal/webapp/master.m3u8
@@ -2307,23 +2315,14 @@ https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
 #EXTINF:-1 tvg-id="Vevo90s.us" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '90s 🇺🇸
 https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 
-#EXTINF:-1 tvg-id="PLUTOVevoIconosLatinos.us" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Íconos Latinos 🇺🇸
+#EXTINF:-1 tvg-id="64d161c93c785e0008df575e" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Íconos Latinos 🇺🇸
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 
-#EXTINF:-1 tvg-id="VevoRock.us" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Retro Rock 🇺🇸
+#EXTINF:-1 tvg-id="61d4b38226b8a50007fe03a6" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Retro Rock 🇺🇸
 https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
 
 ###### STREAM DE RADIOS ######
-
-#EXTINF:-1 tvg-id="ar0017" tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png" group-title="Radio AM 🇦🇷" user-agent="iPhone", AR|12 🇦🇷 (Op. 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
-http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/InformacionPeriodistica.stream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ar0017" tvg-logo="https://cdn2.storage.foromedios.com/original/3X/a/7/a7a69b52617e4f5d0d927062b28dfb95532029c2.png" group-title="Radio AM 🇦🇷" user-agent="iPhone", AR|12 🇦🇷 (Op. 2)
-#EXTVLCOPT:http-user-agent=iPhone
-https://nameless-resonance-f644.javimarki.workers.dev/3
-#http://190.7.19.197:9000/play/a00o/index.m3u8
 
 #EXTINF:-1 tvg-id="0182" tvg-logo="https://www.aeradio.cl/wp-content/uploads/2024/04/AE-RADIO-2024.png" group-title="Radio FM 🇨🇱",AE Radio TV 🇨🇱
 #EXTVLCOPT:http-reconnect=true
