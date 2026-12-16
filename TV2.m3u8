@@ -243,6 +243,9 @@ http://170.83.16.50/AXN/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 https://cdn-aovivo-atualplay.nxtv.com.br/AXN/index.m3u8
 
+#EXTINF:-1 tvg-id="AXN.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/axn-ar.png?raw=true" group-title="General 🇧🇷",AXN 🇧🇷 (Op. 3)
+https://streaming.sattvgo.com.br/AXN_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="BandSports.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/band-sports-br.png?raw=true" group-title="Deportes 🇧🇷",Band Sports 🇧🇷 (Op. 1)
 #EXTVLCOPT:http-reconnect=true
 http://131.196.103.111:8089/BANDSPORTS/index.m3u8
@@ -254,6 +257,9 @@ http://185.152.67.187:14474/
 #EXTINF:-1 tvg-id="BandSports.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/band-sports-br.png?raw=true" group-title="Deportes 🇧🇷",Band Sports 🇧🇷 (Op. 3)
 #EXTVLCOPT:http-reconnect=true
 https://cdn-aovivo-atualplay.nxtv.com.br/BAND_SPORTS/index.m3u8
+
+#EXTINF:-1 tvg-id="BandSports.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/band-sports-br.png?raw=true" group-title="Deportes 🇧🇷",Band Sports 🇧🇷 (Op. 4)
+https://streaming.sattvgo.com.br/BAND_SPORTS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="beINSportUSA.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/bein-sports-us.png?raw=true" group-title="Deportes 🇺🇸",beIN SPORTS 🇺🇸
 https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8
@@ -467,6 +473,9 @@ http://181.209.38.115:8000/play/a00z/index.m3u8
 ##EXTINF:-1 tvg-id="ComedyCentral.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/comedy-central-ar.png?raw=true" group-title="General 🇦🇷",Comedy Central 🇦🇷 (Op. 6)
 #http://138.121.114.91:8001/play/a072/index.m3u8
 
+#EXTINF:-1 tvg-id="1812" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/comedy-central-ar.png?raw=true" group-title="General 🌎",Comedy Central 🌎
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
+
 #EXTINF:-1 tvg-id="Comedy.Central.HD.us2" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/comedy-central-ar.png?raw=true" group-title="General 🇺🇸",Comedy Central 🇺🇸
 http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 
@@ -533,8 +542,11 @@ http://181.209.38.115:8000/play/a02g/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-channel-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery Channel 🇦🇷 (Op. 6)
 http://138.121.114.91:8001/play/a08g/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-channel-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Channel 🇧🇷 
+#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-channel-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Channel 🇧🇷 (Op. 1)
 http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryChannel.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-channel-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Channel 🇧🇷 (Op. 2)
+https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-home-and-health-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery H&H 🇦🇷 (Op. 1)
 http://181.209.37.74:8001/play/a08f/index.m3u8?token=miguel2026
@@ -566,6 +578,9 @@ http://185.152.67.187:14355
 #EXTINF:-1 tvg-id="DiscoveryScience.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-science-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Science 🇧🇷 (Op. 2)
 http://170.83.16.50/DISCOVERY_SCIENCE/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryScience.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-science-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Science 🇧🇷 (Op. 3)
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryTheater.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-theater-hd-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery Theater 🇦🇷 (Op. 1)
 http://190.7.19.206:8098/play/a0mu/index.m3u8
 
@@ -581,14 +596,20 @@ http://185.152.67.187:14361
 #EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-theater-hd-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Theater 🇧🇷 (Op. 2)
 http://170.83.16.50/DISCOVERY_THEATER/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryTheater.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-theater-hd-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery Theater 🇧🇷 (Op. 3)
+https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-turbo-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery Turbo 🇦🇷 (Op. 1)
 http://190.7.19.197:9000/play/a045/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryTurbo.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-turbo-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery Turbo 🇦🇷 (Op. 2)
 http://181.209.38.115:8000/play/a02j/index.m3u8
 
-#EXTINF:-1 tvg-id="DiscoveryTurbo.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-turbo-ar.png?raw=trueg" group-title="Documentales 🇧🇷",Discovery Turbo 🇧🇷 
+#EXTINF:-1 tvg-id="DiscoveryTurbo.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-turbo-ar.png?raw=trueg" group-title="Documentales 🇧🇷",Discovery Turbo 🇧🇷 (Op. 1)
 http://170.83.16.50/DISCOVERY_TURBO/index.m3u8
+
+#EXTINF:-1 tvg-id="DiscoveryTurbo.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-turbo-ar.png?raw=trueg" group-title="Documentales 🇧🇷",Discovery Turbo 🇧🇷 (Op. 2)
+https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryWorld.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-world-hd-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery World 🇦🇷 (Op. 1)
 http://190.7.19.206:8098/play/a0mw/index.m3u8
@@ -605,6 +626,9 @@ http://185.152.67.187:14373
 #EXTINF:-1 tvg-id="DiscoveryWorld.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-world-hd-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery World 🇧🇷 (Op. 2)
 http://170.83.16.50/DISCOVERY_WORLD/index.m3u8
 
+#EXTINF:-1 tvg-id="DiscoveryWorld.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-world-hd-ar.png?raw=true" group-title="Documentales 🇧🇷",Discovery World 🇧🇷 (Op. 4)
+https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="DiscoveryWorld.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-world-hd-ar.png?raw=true" group-title="Documentales 🇺🇸",Discovery World 🌎
 http://190.108.83.69:8000/play/a036/index.m3u8
 
@@ -618,6 +642,7 @@ http://190.7.19.206:8098/play/a0qn/index.m3u8
 #EXTINF:-1 tvg-id="1431" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true" group-title="Deportes 🌎",DSports 🌎 (Op. 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/dsports1/playlist.m3u8
+#http://13.140.226.5:8000/play/DSPORT/index.m3u8
 
 #EXTINF:-1 tvg-id="1431" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/dsports-lam.png?raw=true" group-title="Deportes 🌎",DSports 🌎 (Op. 3)
 http://45.188.229.33:8000/play/a1iw/index.m3u8
@@ -795,7 +820,7 @@ http://138.121.114.91:8001/play/a099/index.m3u8
 http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/ESPN1.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Espn.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1 🇦🇷 (Op. 11)
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090652&extension=ts
+http://38.3.176.165:15002/play/a0qu
 
 #EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 1 🇧🇷 (Op. 1)
 http://170.83.16.50/ESPN/index.m3u8
@@ -808,6 +833,18 @@ http://streamer.sattvacabo.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mp
 
 #EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 1 🇧🇷 (Op. 4)
 http://45.185.15.154:9080/stream/59/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 1 🇧🇷 (Op. 5)
+https://streaming.sattvgo.com.br/ESPN_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇨🇱",ESPN 1 🇨🇱 (Op. 1)
+http://190.108.93.180:8000/play/a03l/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇨🇱",ESPN 1 🇨🇱 (Op. 2)
+http://179.1.146.22:8000/play/a0sb/index.m3u8
+
+#EXTINF:-1 tvg-id="ESPN.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇨🇱",ESPN 1 🇨🇱 (Op. 3)
+http://190.93.224.42/ESPN/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇺🇸",ESPN 1 🇺🇸 
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
@@ -853,6 +890,12 @@ https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_2/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 2 🇧🇷 (Op. 3)
 http://streamer.sattvacabo.com.br/ESPN2/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
+#EXTINF:-1 tvg-id="ESPN2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 2 🇧🇷 (Op. 4)
+https://streaming.sattvgo.com.br/ESPN2_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN2.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇨🇱",ESPN 2 🇨🇱
+http://190.93.224.42/ESPN-2/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-2-ar.png?raw=true" group-title="Deportes 🇺🇸",ESPN 2 🇺🇸 
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 
@@ -886,7 +929,13 @@ http://cdn-zapster-ros.trapemn.tv:1935/prueba_block/ESPN3.stream/playlist.m3u8
 https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_3/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 3 🇧🇷 (Op. 2)
+https://streaming.sattvgo.com.br/ESPN3_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes 🇧🇷",ESPN 3 🇧🇷 (Op. 3)
 http://streamer.sattvacabo.com.br/ESPN3/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+
+#EXTINF:-1 tvg-id="ESPN3.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-3-ar.png?raw=true" group-title="Deportes 🇨🇱",ESPN 3 🇨🇱
+http://190.93.224.42/ESPN-3/index.m3u8
 
 #EXTINF:-1 tvg-id="Espn4.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇦🇷",ESPN 4 🇦🇷 (Op. 1)
 http://45.188.229.33:8000/play/a1dg/index.m3u8?hls
@@ -923,6 +972,12 @@ https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_4/index.m3u8
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇧🇷",ESPN 4 🇧🇷 (Op. 2)
 http://streamer.sattvacabo.com.br/ESPN4/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
+#EXTINF:-1 tvg-id="ESPN4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇧🇷",ESPN 4 🇧🇷 (Op. 3)
+https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ESPN4.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇨🇱",ESPN 4 🇨🇱
+http://190.93.224.42/ESPN-4/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN5.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-5-br.png?raw=true" group-title="Deportes 🇧🇷",ESPN 5 🇧🇷 (Op. 1)
 #EXTVLCOPT:network-caching=1000
 https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_5/index.m3u8
@@ -948,9 +1003,11 @@ http://190.108.91.206:9050/play/a032/index.m3u8
 #EXTINF:-1 tvg-id="3415" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-5-br.png?raw=true" group-title="Deportes 🌎",ESPN 5 🌎 (Op. 6)
 http://38.199.5.160:8000/play/a0a5/index.m3u8
 
+#EXTINF:-1 tvg-id="3415" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-5-br.png?raw=true" group-title="Deportes 🌎",ESPN 5 🌎 (Op. 7)
+http://190.93.224.42/ESPN-5/index.m3u8
+
 #EXTINF:-1 tvg-id="ESPN6.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-6-lam.png?raw=true" group-title="Deportes 🇧🇷",ESPN 6 🇧🇷 (Op. 1)
 https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
-#http://hls1.sua.tv:80/live/espnextrafhd/s.m3u8
 
 #EXTINF:-1 tvg-id="ESPN6.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-6-lam.png?raw=true" group-title="Deportes 🇧🇷",ESPN 6 🇧🇷 (Op. 2)
 http://streamer.sattvacabo.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
@@ -980,7 +1037,7 @@ http://181.205.130.194:4000/play/a07t
 http://190.108.91.206:9050/play/a02w/index.m3u8
 
 #EXTINF:-1 tvg-id="0416" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-6-lam.png?raw=true" group-title="Deportes 🌎",ESPN 6 🌎 (Op. 9)
-http://45.5.117.99:8000/play/a063/index.m3u8
+http://190.93.224.42/ESPN-6/index.m3u8
 
 #EXTINF:-1 tvg-id="0417" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-7-lam.png?raw=true" group-title="Deportes 🌎",ESPN 7 🌎 (Op. 1)
 http://191.97.49.82:8001/play/a00c/index.m3u8
@@ -998,6 +1055,9 @@ http://191.97.59.33:8000/play/a094/index.m3u8
 http://190.108.91.206:9050/play/a049/index.m3u8
 
 #EXTINF:-1 tvg-id="0417" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-7-lam.png?raw=true" group-title="Deportes 🌎",ESPN 7 🌎 (Op. 6)
+http://190.93.224.42/ESPN-7/index.m3u8
+
+#EXTINF:-1 tvg-id="0417" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/espn-7-lam.png?raw=true" group-title="Deportes 🌎",ESPN 7 🌎 (Op. 7)
 http://liketv.xyz:80/alerua5897/24681012/142.m3u8
 
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium 🇦🇷 (Op. 1)
@@ -1037,6 +1097,18 @@ http://181.225.96.99:8000/play/a06q/index.m3u8
 
 #EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 3)
 http://191.52.214.129:8000/play/a08e/index.m3u8
+
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 4)
+http://167.249.29.111:8000/play/a09y/index.m3u8
+
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 5)
+http://190.108.91.206:9050/play/a03w/index.m3u8
+
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 6)
+http://38.137.192.250:8000/play/a0ez
+
+#EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 7)
+http://190.93.224.42/ESPN-PREMIUM/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxSports.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports 1 🇦🇷 (Op. 1)
 http://45.188.229.33:8000/play/a1dh/index.m3u8?hls
@@ -1093,7 +1165,7 @@ http://181.209.38.115:8000/play/a00h/index.m3u8
 
 #EXTINF:-1 tvg-id="FoxSports2.us" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/fox-sports-2-us.png?raw=true" group-title="Deportes 🇺🇸",Fox Sports 2 🇺🇸
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTcyNzQ4MDM1Njk6Y2RubGl2ZXR2LnR2OmI4MTc5M2ZkZDJkMDdlNzYuNDAwN2I3OTI4NmZiZDlkZGZjMWM0NTkyOGZiY2RkNDQ3ZGI1ZDg0N2VhNmE0Yzk0ZTA3MzEwNmI3OTBiYzMzOQ
+https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf26/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjI2OjE3OTc0NTY2MDQ1MDA6Y2RubGl2ZXR2LnR2OjcwOTJhMzFiNTg1NzI3MzYuODc4Mjk4YTVjOTFlZjIzNjdmYTgyZTA1NWI5OTlmNTAxMTZiNzk1NGQzYTViZTg3NGZiMDBlNDYwZTljYmZjNQ
 
 #EXTINF:-1 tvg-id="FoxSports3.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/fox-sports-3-ar.png?raw=true" group-title="Deportes 🇦🇷",Fox Sports 3 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -1416,6 +1488,9 @@ http://185.152.67.187:14379
 #EXTINF:-1 tvg-id="InvestigacaoDiscovery.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/investigation-discovery-us.png?raw=true" group-title="Documentales 🇧🇷",Investigation Discovery 🇧🇷 (Op. 2)
 http://170.83.16.50/DISCOVERY_ID/index.m3u8
 
+#EXTINF:-1 tvg-id="InvestigacaoDiscovery.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-states/investigation-discovery-us.png?raw=true" group-title="Documentales 🇧🇷",Investigation Discovery 🇧🇷 (Op. 3)
+https://streaming.sattvgo.com.br/ID_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-name="LaNacion+.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-LN.png?raw=true" group-title="Noticias 🇦🇷",LN+ 🇦🇷 (Op. 1)
 http://lotv.plus:80/play/tPApH_2y8rfTM5JTOBjBg2LpEa-1pXbJFz4yOFcEKOTvrVJC4lPN2kxcRbyA66hz/ts
 
@@ -1496,8 +1571,7 @@ http://45.188.229.33:8000/play/a1ar/index.m3u8
 http://138.121.114.91:8001/play/a09f/index.m3u8
 
 #EXTINF:-1 tvg-id="NatGeo.us" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/01-Natgeo.png?raw=true" group-title="Documentales 🇺🇸",National Geographic 🇺🇸
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://tvsen6.aynaott.com/natgeo/index.m3u8?e=1784102611&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=be23b688e0d8482e77b3a038a220a900
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 
 #EXTINF:-1 tvg-id="0407" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/nba-tv-ar.png?raw=true" group-title="Deportes 🇺🇸",NBA TV 🇺🇸 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -1512,31 +1586,43 @@ https://unlimited1-us.dps.live/nettv/nettv.smil/nettv/livestream1/playlist.m3u8
 #EXTINF:-1 tvg-id="NetTV.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/02-Net.png?raw=true" group-title="Argentina 🇦🇷",NetTV 🇦🇷 (Op. 2)
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 1)
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 1)
 http://79.127.238.228:14157/PremiereClubes
 
-#EXTINF:-1 tvg-id="mov-Premiere.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 2)
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 2)
 https://raw.githubusercontent.com/embedplay/linkplay/refs/heads/main/Streams/PREMIERE.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 3)
-http://45.134.141.161:2200/BRX/Premiere_Clubes_HD/index.m3u8
+#EXTINF:-1 tvg-id="PremiereClubes.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 🇧🇷 (Op. 3)
+https://live.lixe.net/hls/g3/PREMIERE%20CLUBES%201%20HD%2B%20TV/index.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 2 🇧🇷 
+#EXTINF:-1 tvg-id="mov-Premiere2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 2 🇧🇷 (Op. 1)
 https://manotv.s.gy/Pr2/index.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 3 🇧🇷 
+#EXTINF:-1 tvg-id="mov-Premiere2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 2 🇧🇷 (Op. 2)
+https://live.lixe.net/hls/g3/PREMIERE%202%20UHD%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="mov-Premiere3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 3 🇧🇷 (Op. 1)
 https://manotv.s.gy/Pr3/index.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 4 🇧🇷 
+#EXTINF:-1 tvg-id="mov-Premiere3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 3 🇧🇷 (Op. 2)
+https://live.lixe.net/hls/g3/PREMIERE%203%20UHD%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="mov-Premiere4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 4 🇧🇷 (Op. 1)
 https://manotv.s.gy/Pr4/index.m3u8
 
-#EXTINF:-1 tvg-id="mov-Premiere5.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 5 🇧🇷 
+#EXTINF:-1 tvg-id="mov-Premiere4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 4 🇧🇷 (Op. 2)
+https://live.lixe.net/hls/g3/PREMIERE%204%20UHD%20TV/index.m3u8
+
+#EXTINF:-1 tvg-id="mov-Premiere5.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 5 🇧🇷 (Op. 1)
 https://manotv.s.gy/Pr5/index.m3u8
 
-##EXTINF:-1 tvg-id="mov-Premiere6.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 6 🇧🇷 
+#EXTINF:-1 tvg-id="mov-Premiere5.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 5 🇧🇷 (Op. 2)
+https://live.lixe.net/hls/g3/PREMIERE%205%20UHD%20TV/index.m3u8
+
+##EXTINF:-1 tvg-id="mov-Premiere6.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 6 🇧🇷 
 #https://manotv.s.gy/Pr6/index.m3u8
 
-##EXTINF:-1 tvg-id="mov-Premiere7.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere FC 7 🇧🇷
+##EXTINF:-1 tvg-id="mov-Premiere7.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/premiere-br.png?raw=true" group-title="Deportes 🇧🇷",Premiere 7 🇧🇷
 #https://manotv.s.gy/Pr7/index.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 1)
@@ -1587,6 +1673,15 @@ http://168.205.87.198:8555/live/1350/123456/285.m3u8
 #EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Brasil 🇧🇷",RecordTV 🇧🇷 (Op. 3)
 http://186.227.63.210:5000/live/RECORDRJ/playlist.m3u8
 
+#EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Brasil 🇧🇷",RecordTV 🇧🇷 (Op. 4)
+https://net11.sattvgo.com.br/RECORD_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+
+#EXTINF:-1 tvg-id="0447" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Deportes 🇺🇸",RedBull TV 🇺🇸 (Op. 1)
+https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="0447" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Deportes 🇺🇸",RedBull TV 🇺🇸 (Op. 2)
+http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/RedBull.playlist.m3u8
+
 #EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Brasil 🇧🇷",Rede Globo 🇧🇷 (Op. 1)
 #EXTVLCOPT:network-caching=1000
 http://186.227.63.210:5000/live/GLOBORJ/playlist.m3u8
@@ -1623,6 +1718,10 @@ https://net11.sattvgo.com.br/GLOBO_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo
 #EXTVLCOPT:network-caching=1000
 http://79.127.238.228:14172/live.ts
 
+#EXTINF:-1 tvg-id="GloboSP.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Brasil 🇧🇷",Rede Globo 🇧🇷 (Op. 11)
+#EXTVLCOPT:network-caching=1000
+https://streaming.sattvgo.com.br/GLOBO_HD/playlist.m3u8
+
 #EXTINF:-1 tvg-id="SBTBrasil.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sbt-br.png?raw=true" group-title="Brasil 🇧🇷",SBT 🇧🇷 (Op. 1)
 #EXTVLCOPT:network-caching=1000
 https://Jqdqa1.short.gy/SBTRS/index.m3u8
@@ -1631,14 +1730,18 @@ https://Jqdqa1.short.gy/SBTRS/index.m3u8
 #EXTVLCOPT:network-caching=1000
 http://185.152.67.187:14007/live.ts
 
-#EXTINF:-1 tvg-id="SBTRJ.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sbt-br.png?raw=true" group-title="Brasil 🇧🇷",SBT 🇧🇷 (Op. 3)
-http://186.227.63.210:5000/live/SBTRJ/playlist.m3u8
+#EXTINF:-1 tvg-id="SBTBrasil.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sbt-br.png?raw=true" group-title="Brasil 🇧🇷",SBT 🇧🇷 (Op. 3)
+#EXTVLCOPT:network-caching=1000
+https://stream.istv.com.br/SBT/index.m3u8
 
 #EXTINF:-1 tvg-id="SBTRJ.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sbt-br.png?raw=true" group-title="Brasil 🇧🇷",SBT 🇧🇷 (Op. 4)
+http://186.227.63.210:5000/live/SBTRJ/playlist.m3u8
+
+#EXTINF:-1 tvg-id="SBTRJ.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sbt-br.png?raw=true" group-title="Brasil 🇧🇷",SBT 🇧🇷 (Op. 5)
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 
 ##EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-f1-uk.png?raw=true" group-title="Automovilismo 🇬🇧",Sky Sport F1 🇬🇧 (Op. 1)
-##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8
 
 #EXTINF:-1 tvg-id="SonyChannel.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/sony-channel-ar.png?raw=true" group-title="Cine 🇦🇷",Sony Channel 🇦🇷 (Op. 1)
@@ -1728,10 +1831,14 @@ https://manotv.s.gy/Sp1/index.m3u8
 http://45.185.15.154:9080/stream/15/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 🇧🇷 (Op. 3)
-http://dns.explouddev.com/live/992005733/61992005733/547.m3u8
+https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 🇧🇷 (Op. 4)
-http://45.185.11.126:8000/play/a05g/index.m3u8
+http://dns.explouddev.com/live/992005733/61992005733/547.m3u8
+
+#EXTINF:-1 tvg-id="SporTV.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 🇧🇷 (Op. 5)
+https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8
+#http://45.185.11.126:8000/play/a05g/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv2-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 2 🇧🇷 (Op. 1)
 https://manotv.s.gy/Sp2/index.m3u8
@@ -1743,7 +1850,8 @@ http://45.185.15.154:9080/stream/14/index.m3u8
 http://dns.explouddev.com/live/992005733/61992005733/554.m3u8
 
 #EXTINF:-1 tvg-id="SporTV2.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv2-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 2 🇧🇷 (Op. 4)
-http://45.185.11.126:8000/play/a05f/index.m3u8
+https://live.lixe.net/hls/g3/SporTV2%20HD%2B%20TV/index.m3u8
+#http://45.185.11.126:8000/play/a05f/index.m3u8
 
 #EXTINF:-1 tvg-id="SporTV3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv3-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 3 🇧🇷 (Op. 1)
 https://manotv.s.gy/Sp3/index.m3u8
@@ -1758,7 +1866,8 @@ http://185.152.67.187:14298
 http://dns.explouddev.com/live/992005733/61992005733/559.m3u8
 
 #EXTINF:-1 tvg-id="SporTV3.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/sportv3-br.png?raw=true" group-title="Deportes 🇧🇷",SporTV 3 🇧🇷 (Op. 5)
-http://45.185.11.126:8000/play/a06v/index.m3u8
+https://live.lixe.net/hls/g3/SporTV3%20UHD%20TV/index.m3u8
+#http://45.185.11.126:8000/play/a06v/index.m3u8
 
 #EXTINF:-1 tvg-id="StarChannel.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-StarChannel.png?raw=true" group-title="General 🇦🇷",Star Channel 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -1919,6 +2028,9 @@ https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 #EXTINF:-1 tvg-id="TNT.br" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-TNT.png?raw=true" group-title="Cine 🇧🇷",TNT 🇧🇷 (Op. 3)
 http://170.83.16.50/TNT/index.m3u8
 
+#EXTINF:-1 tvg-id="TNT.br" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/05-TNT.png?raw=true" group-title="Cine 🇧🇷",TNT 🇧🇷 (Op. 4)
+https://net11.sattvgo.com.br/TNT/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+
 #EXTINF:-1 tvg-id="TNTNovelas.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/06-TNTNovelas.png?raw=true group-title="Novelas 🇦🇷",TNT Novelas 🇦🇷 (Op. 1)
 http://190.7.19.197:9000/play/a00g/index.m3u8
 
@@ -1970,22 +2082,28 @@ http://138.121.114.91:8001/play/a06z/index.m3u8
 http://cdn-zapster-ros.trapemn.tv:1935/CD-Latam-F24/TNT_SPORTS_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium 🇦🇷 (Op. 8)
+http://190.7.19.206:8098/play/a0pu/index.m3u8
+
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium 🇦🇷 (Op. 9)
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090608&extension=ts
 
-#EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 
+#EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 (Op. 1)
 http://190.108.83.69:8000/play/a03i
 
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="Deportes 🇬🇧",TNT Sports 1 🇬🇧
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTcyNzQ4MDYyNjg6Y2RubGl2ZXR2LnR2OmNlNGQ4MTA2OTkyMGZlNDEuOTdlNDk3NTA5NTRmNTYzZDJlMzcyYzVkYjAzNDVmN2VhMjkxN2VhMWRlYTk5NGRiZTYxMjJiYTE1ZjQwOWI3MA
+#EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 (Op. 2)
+http://190.93.224.42/TNT-SPORTS-2/index.m3u8
 
-#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-2-uk.png" group-title="Deportes 🇬🇧",TNT Sports 2 🇬🇧
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTcyNzQ4MDY0Mzk6Y2RubGl2ZXR2LnR2OmI2NWNhYTVjYjRhNTg4MzYuMzVlMGQzMTgzNjg5Zjc0ZWYyNmYwZTA5ZGYwZDU1ZmNhOTE1OGNlNWEwYjlkZmU2N2JiMzI2MTgxMTUyN2M1NQ
+##EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="Deportes 🇬🇧",TNT Sports 1 🇬🇧
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
+#https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c88f/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODhmOjE3OTcyNzQ4MDYyNjg6Y2RubGl2ZXR2LnR2OmNlNGQ4MTA2OTkyMGZlNDEuOTdlNDk3NTA5NTRmNTYzZDJlMzcyYzVkYjAzNDVmN2VhMjkxN2VhMWRlYTk5NGRiZTYxMjJiYTE1ZjQwOWI3MA
 
-#EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-3-uk.png" group-title="Deportes 🇬🇧",TNT Sports 3 🇬🇧
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTcyNzQ4MDY2NDA6Y2RubGl2ZXR2LnR2OmI0NjY4MzRhZmU0ODEzZTYuYzhlNTM1NTI0NzI5M2E3ZTY5NDlmNmJhNzIwODdiZGRjZThiOGM2ZmFjOWE3NDljNWY5NTIxODRjMTcwMzI4Mw
+##EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-2-uk.png" group-title="Deportes 🇬🇧",TNT Sports 2 🇬🇧
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
+#https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c892/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODkyOjE3OTcyNzQ4MDY0Mzk6Y2RubGl2ZXR2LnR2OmI2NWNhYTVjYjRhNTg4MzYuMzVlMGQzMTgzNjg5Zjc0ZWYyNmYwZTA5ZGYwZDU1ZmNhOTE1OGNlNWEwYjlkZmU2N2JiMzI2MTgxMTUyN2M1NQ
+
+##EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-3-uk.png" group-title="Deportes 🇬🇧",TNT Sports 3 🇬🇧
+##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
+#https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTcyNzQ4MDY2NDA6Y2RubGl2ZXR2LnR2OmI0NjY4MzRhZmU0ODEzZTYuYzhlNTM1NTI0NzI5M2E3ZTY5NDlmNmJhNzIwODdiZGRjZThiOGM2ZmFjOWE3NDljNWY5NTIxODRjMTcwMzI4Mw
 
 ##EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" group-title="Deportes 🇬🇧",TNT Sports 4 🇬🇧
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
@@ -2163,6 +2281,9 @@ http://79.127.238.228:14647
 
 #EXTINF:-1 tvg-id="WarnerChannel.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/warner-channel-lam.png?raw=true" group-title="General 🇧🇷",Warner Channel 🇧🇷 (Op. 2)
 https://cdn-aovivo-atualplay.nxtv.com.br/WARNER_CHANNEL/index.m3u8
+
+#EXTINF:-1 tvg-id="WarnerChannel.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/warner-channel-lam.png?raw=true" group-title="General 🇧🇷",Warner Channel 🇧🇷 (Op. 3)
+https://net11.sattvgo.com.br/WARNER_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
 #EXTINF:-1 tvg-id="0832" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/world-latin-america/warner-channel-lam.png?raw=true" group-title="General 🌎",Warner Channel 🌎 (Op. 1)
 http://181.224.255.210:8001/play/a0od/index.m3u8
