@@ -18,7 +18,7 @@ https://617c5175c970b.streamlock.net:4444/13max2/live13maxtv2026/playlist.m3u8
 http://45.188.229.33:8000/play/a1al/index.m3u8?hls
 
 #EXTINF:-1 tvg-id="AandE.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a-and-e-ar.png?raw=true" group-title="General 🇦🇷",A&E 🇦🇷 (Op. 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 http://190.7.19.197:9000/play/a00c/index.m3u8
 
 #EXTINF:-1 tvg-id="AandE.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a-and-e-ar.png?raw=true" group-title="General 🇦🇷",A&E 🇦🇷 (Op. 3)
@@ -43,13 +43,12 @@ http://79.127.238.228:14551
 http://170.83.16.50/AeE/index.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 🇦🇷 (Op. 1)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist_720p.m3u8?sense=true
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 🇦🇷 (Op. 2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/eh9gc-bail8-o30pk-k1hih_720p/index.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/a24-ar.png?raw=true" group-title="Noticias 🇦🇷",A24 🇦🇷 (Op. 3)
@@ -91,18 +90,22 @@ http://181.209.38.115:8000/play/a06g/index.m3u8?hls
 http://cdn-zapster-ros.trapemn.tv:1935/Zapster/Adult_Swim.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 1)
-http://181.209.37.74:8001/play/a064/index.m3u8?token=miguel2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/bi2ih-e4ike-kb3hi-4fhf5.m3u8
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 2)
-http://190.7.19.197:9000/play/a046/index.m3u8
+http://181.209.37.74:8001/play/a064/index.m3u8?token=miguel2026
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 3)
-http://138.121.113.213:8001/play/a064
+http://190.7.19.197:9000/play/a046/index.m3u8
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 4)
-http://181.209.38.115:8000/play/a00s/index.m3u8
+http://138.121.113.213:8001/play/a064
 
 #EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 5)
+http://181.209.38.115:8000/play/a00s/index.m3u8
+
+#EXTINF:-1 tvg-id="Amc.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇦🇷",AMC 🇦🇷 (Op. 6)
 http://138.121.114.91:8001/play/a064/index.m3u8
 
 ##EXTINF:-1 tvg-id="AMC.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/amc-ar.png?raw=true" group-title="Cine 🇧🇷",AMC 🇧🇷 
@@ -296,6 +299,10 @@ https://bein-esp-xumo.amagi.tv/playlist.m3u8
 #EXTVLCOPT:network-caching=1000
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol1080.m3u8
 
+#EXTINF:-1 tvg-id="0406" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="Deportes 🇺🇸",beIN SPORTS XTRA en Español 🇺🇸 (Op. 4)
+#EXTVLCOPT:network-caching=1000
+http://liketv.xyz:80/live/alerua5897/24681012/7198.m3u8
+
 #EXTINF:-1 tvg-id="C5N.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHc5n.png?raw=true" group-title="Noticias 🇦🇷",C5N 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 https://joy.nx-pc.edge-apps.net/hls/84aje-kf2n1-d1fjp-jd44i_720p/index.m3u8
@@ -336,6 +343,10 @@ https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CarasTV.ar" tvg-logo="https://fotos.perfil.com/2024/03/01/trim/987/555/caras-tv-1763217.jpg" group-title="General 🇦🇷",Caras TV 🇦🇷 (Op. 2)
 https://radiosargentina.com.ar/php/artvDI.php?id=ARCD_CABA___WEBCARASTV___
+
+#EXTINF:-1 tvg-id="CarasTV.ar" tvg-logo="https://fotos.perfil.com/2024/03/01/trim/987/555/caras-tv-1763217.jpg" group-title="General 🇦🇷",Caras TV 🇦🇷 (Op. 3)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/na8aa-7l8ko-4gd7d-p3613.m3u8
 
 #EXTINF:-1 tvg-id="CarasTV.br" tvg-logo="https://fotos.perfil.com/2024/03/01/trim/987/555/caras-tv-1763217.jpg" group-title="General 🇧🇷",Caras TV 🇧🇷 
 https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Caras/CarasTV_BR/CarasTV.m3u8
@@ -431,19 +442,19 @@ https://g5.vxral-hor.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-10004
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090577&extension=ts
 
-#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 1)
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 1)
 http://181.209.38.115:8000/play/a004/index.m3u8
 
-#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 2)
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 2)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist1080p.m3u8
 
-#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 3)
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 3)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/CNN_ESPANOL/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DCNN_ESPANOL_stream_di&_cdn_session=3534428829&_cdn_token=9e7ae6b8e5299c9cfb2e5aabb223b96fa4a5720c
 
-#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 4)
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 4)
 http://181.209.37.74:8001/play/a093/index.m3u8?token=miguel2026
 
-#EXTINF:-1 tvg-id="CnnenEspañol.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 5)
+#EXTINF:-1 tvg-id="0210" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/cnn-en-espanol-ar.png?raw=true" group-title="Noticias 🌎",CNN en Español 🌎 (Op. 5)
 http://138.121.113.213:8001/play/a093
 
 #EXTINF:-1 tvg-id="CNNBrasil.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/cnn-brasil-br.png?raw=true" group-title="Noticias 🇧🇷",CNN 🇧🇷 (Op. 1)
@@ -496,30 +507,39 @@ http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090576&exte
 https://nameless-resonance-f644.javimarki.workers.dev/6
 
 #EXTINF:-1 tvg-name="CronicaTV.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/noticias/CHcronicatv.png?raw=true"  group-title="Noticias 🇦🇷",Crónica TV 🇦🇷 (Op. 6)
-http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/CronicaTv.playlist.m3u8
+http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/CronicaTv.playlist.
 
-#EXTINF:-1 tvg-id="DAZNF1.es" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png?raw=true" group-title="Automovilismo 🇪🇸",DAZN F1 🇪🇸 
+#EXTINF:-1 tvg-id="DAZNF1.es" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png?raw=true" group-title="Automovilismo 🇪🇸",DAZN F1 🇪🇸 (Op. 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:network-caching=1000
+http://31.43.191.125:8080/live/vip2371775319895/9265b2325e78/251.m3u8
+
+#EXTINF:-1 tvg-id="DAZNF1.es" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png?raw=true" group-title="Automovilismo 🇪🇸",DAZN F1 🇪🇸 (Op. 2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://013tv.com:8080/F24657/f44540b5/1672
 
 #EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/e1okh-afcc2-ejm6-h8gdj.m3u8
+
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 2)
 #EXTVLCOPT:network-caching=1000
 http://190.7.19.197:9000/play/a05d/index.m3u8
 
-#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 2)
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 3)
 http://181.209.37.74:8001/play/a07f/index.m3u8?token=miguel2026
 
-#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 3)
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 4)
 http://138.121.113.213:8001/play/a07f
 
-#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 4)
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 5)
 http://181.209.38.115:8000/play/a00a/index.m3u8
 
-#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 5)
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 6)
 http://138.121.114.91:8001/play/a07f/index.m3u8
 
-#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 6)
+#EXTINF:-1 tvg-id="DeporTv.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/deportv-ar.png?raw=true" group-title="Deportes 🇦🇷",DeporTV 🇦🇷 (Op. 7)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090575&extension=ts
 #http://ltv.ddns.net:8080/rs086808/mpZJHKchMB/81462.m3u8
@@ -549,9 +569,13 @@ http://170.83.16.50/DISCOVERY_CHANNEL/index.m3u8
 https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-home-and-health-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery H&H 🇦🇷 (Op. 1)
-http://181.209.37.74:8001/play/a08f/index.m3u8?token=miguel2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/5ea6f-88j6g-p7811-p312n_720p/index.m3u8
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-home-and-health-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery H&H 🇦🇷 (Op. 2)
+http://181.209.37.74:8001/play/a08f/index.m3u8?token=miguel2026
+
+#EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-home-and-health-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery H&H 🇦🇷 (Op. 3)
 http://138.121.113.213:8001/play/a08f
 
 #EXTINF:-1 tvg-id="DiscoveryHomeAndHealth.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/discovery-home-and-health-ar.png?raw=true" group-title="Documentales 🇦🇷",Discovery H&H 🇦🇷 (Op. 3)
@@ -784,7 +808,15 @@ http://138.121.113.213:8001/play/a07b
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece 🇦🇷 (Op. 10)
 http://181.209.38.115:8000/play/a00n/index.m3u8
 
-#EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro 🇦🇷 
+#EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro 🇦🇷 (Op. 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/encuentro.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro 🇦🇷 (Op. 2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/9bh05-pfjmo-a54l8-a4hgk.m3u8
+
+#EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro 🇦🇷 (Op. 3)
 http://45.179.152.42:8000/play/a03a
 
 #EXTINF:-1 tvg-id="Espn.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/espn-ar.png?raw=true" group-title="Deportes 🇦🇷",ESPN 1 🇦🇷 (Op. 1)
@@ -975,7 +1007,7 @@ http://streamer.sattvacabo.com.br/ESPN4/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mp
 #EXTINF:-1 tvg-id="ESPN4.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇧🇷",ESPN 4 🇧🇷 (Op. 3)
 https://streaming.sattvgo.com.br/ESPN4_HD/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ESPN4.cl" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇨🇱",ESPN 4 🇨🇱
+#EXTINF:-1 tvg-id="0414" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-4-br.png?raw=true" group-title="Deportes 🇨🇱",ESPN 4 🇨🇱
 http://190.93.224.42/ESPN-4/index.m3u8
 
 #EXTINF:-1 tvg-id="ESPN5.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/espn-5-br.png?raw=true" group-title="Deportes 🇧🇷",ESPN 5 🇧🇷 (Op. 1)
@@ -1088,6 +1120,9 @@ http://138.121.114.91:8001/play/a086/index.m3u8
 #EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium 🇦🇷 (Op. 9)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0
 http://cdn-zapster-ros.trapemn.tv:1935/C-DatamF1536ZZZ/ESPN_Premium_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-id="EspnPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🇦🇷",ESPN Premium 🇦🇷 (Op. 10)
+http://noatv.xyz:8080/live/999777/999777/968047.m3u8
 
 #EXTINF:-1 tvg-id="0418" tvg-logo="https://github.com/dvds1151/AR-TV/blob/7e1299b80b71c9be5e9047aee6b1e20b9a5146c7/icons/07-EspnPremium.png?raw=true" group-title="Deportes 🌎",ESPN Premium 🌎 (Op. 1)
 http://181.78.197.59:8000/play/a09l/index.m3u8
@@ -1362,6 +1397,9 @@ http://179.1.146.22:8000/play/a0hg/index.m3u8
 http://190.61.63.140:8000/play/a06x/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOPop.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-pop-ar.png?raw=true" group-title="Cine 🌎",HBO POP 🌎 (Op. 8)
+http://190.60.37.115:8001/play/a0ww/index.m3u8
+
+#EXTINF:-1 tvg-id="HBOPop.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-pop-ar.png?raw=true" group-title="Cine 🌎",HBO POP 🌎 (Op. 9)
 http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTIxIExBVDogSEJPIFBvcA==&t=p&f=.m3u8
 
 #EXTINF:-1 tvg-id="HBOSignature.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-signature-ar.png?raw=true" group-title="Cine 🌎",HBO Signature 🌎 (Op. 1)
@@ -1373,6 +1411,9 @@ http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=NTIyIExBVDogSEJPIFNpZ25hdHVy
 
 #EXTINF:-1 tvg-id="HBOSignature.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-signature-ar.png?raw=true" group-title="Cine 🌎",HBO Signature 🌎 (Op. 3)
 http://181.224.255.210:8001/play/a0re/index.m3u8?hls
+
+#EXTINF:-1 tvg-id="HBOSignature.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-signature-ar.png?raw=true" group-title="Cine 🌎",HBO Signature 🌎 (Op. 4)
+http://190.60.37.115:8001/play/a0n9/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOSignature.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-xtreme-ar.png?raw=true" group-title="Cine 🌎",HBO Xtreme 🌎 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -1626,24 +1667,28 @@ https://live.lixe.net/hls/g3/PREMIERE%205%20UHD%20TV/index.m3u8
 #https://manotv.s.gy/Pr7/index.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 1)
-http://190.7.19.206:8098/play/a0mi/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/3la6l-e802j-1ekem-6k9o6.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 2)
-http://190.7.19.197:9000/play/a04r/index.m3u8
+http://190.7.19.206:8098/play/a0mi/index.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 3)
-http://181.115.239.66:8000/play/a00z/index.m3u8
+http://190.7.19.197:9000/play/a04r/index.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 4)
-http://181.209.37.74:8001/play/a06s/index.m3u8?token=miguel2026
+http://181.115.239.66:8000/play/a00z/index.m3u8
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 5)
-http://138.121.113.213:8001/play/a06s
+http://181.209.37.74:8001/play/a06s/index.m3u8?token=miguel2026
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 6)
-http://181.209.38.115:8000/play/a02s/index.m3u8
+http://138.121.113.213:8001/play/a06s
 
 #EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 7)
+http://181.209.38.115:8000/play/a02s/index.m3u8
+
+#EXTINF:-1 tvg-id="Quiero.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/a2909ca32b47b29df8a65d0675e330b66313c7c9/logos/musica/CHquieromusica.png?raw=true" group-title="Música 🇦🇷",Quiero Música 🇦🇷 (Op. 8)
 http://138.121.114.91:8001/play/a06s/index.m3u8
 
 #EXTINF:-1 tvg-id="co0002" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="Colombia 🇨🇴",RCN 🇨🇴 (Op. 1)
@@ -2087,6 +2132,9 @@ http://190.7.19.206:8098/play/a0pu/index.m3u8
 #EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium 🇦🇷 (Op. 9)
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090608&extension=ts
 
+#EXTINF:-1 tvg-id="TNTSportsPremium.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇦🇷",TNT Sports Premium 🇦🇷 (Op. 10)
+http://noatv.xyz:8080/live/999777/999777/9155.m3u8
+
 #EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 (Op. 1)
 http://190.108.83.69:8000/play/a03i
 
@@ -2113,7 +2161,8 @@ http://190.93.224.42/TNT-SPORTS-2/index.m3u8
 http://190.61.42.218:9000/play/a06i/index.m3u8
 
 #EXTINF:-1 tvg-id="0308" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/tooncast-ar.png?raw=true" group-title="Caricaturas 🌎",Tooncast 🌎 (Op. 2)
-http://190.7.19.197:9000/play/a01w/index.m3u8
+https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8
+#http://190.7.19.197:9000/play/a01w/index.m3u8
 
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-logo="https://88producciones.com.ar/wp-content/uploads/2021/07/88Prensa_logos-TVPublica2.png" group-title="Argentina 🇦🇷",TV Pública 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
@@ -2481,19 +2530,23 @@ https://cdn.livespanel.com/live/fmodia/chunks.m3u8
 #EXTVLCOPT:http-user-agent=iPhone
 https://cdn.livespanel.com/live/mobile/playlist.m3u8
 
+#EXTINF:0 tvg-id="UrbanaPlay.ar" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cebcaef4-7090-4893-b340-8aecad1b68bd-profile_image-300x300.png" group-title="Radio FM 🇦🇷",Radio Urbana Play 104.3 🇦🇷 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/3dn0g-j9clp-hngk7-ki23g.m3u8
+
 #EXTINF:-1 tvg-id="Sónica 102.3" tvg-logo="https://radiosonicafm.com.ar/icons/icon@512.png?v1" group-title="Radio FM 🇦🇷",Radio Sónica 102.3 (Paso de los Libres) 🇦🇷 [Not 24/7]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 https://vivo.solumedia.com:19360/sonica/sonica.m3u8
 
-#EXTINF:-1 tvg-id="Vorterix.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/cinecity.net/logos/radio-en-vivo/CHvorterix.png?raw=true" group-title="Radio 🇦🇷" user-agent="iPhone",Vorterix 🇦🇷
-#EXTVLCOPT:http-user-agent=iPhone
+#EXTINF:-1 tvg-id="Vorterix.ar" tvg-logo="https://github.com/CINECITY2023/cinecity/blob/cinecity.net/logos/radio-en-vivo/CHvorterix.png?raw=true" group-title="Radio Streaming 🇦🇷",Vorterix 🇦🇷
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/148.0.0.0 Safari/537.36
 #EXTVLCOPT:http-reconnect=true
 https://prepublish.f.qaotic.net:443/a08/ngrp:vorterix_video1-20057_all/vorterix_video1-20057_720p.m3u8
 
 ###### RADIOS ######
 
-#EXTINF:-1 tvg-id="RADIO ASPEN.ar" tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30" tvg-banner="https://cdn.aptoide.com/imgs/1/2/e/12efee597500e110fa409eece3f93f42_fgraphic.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Aspen 102.3 🇦🇷
+#EXTINF:-1 tvg-id="RadioAspen.ar" tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30" tvg-banner="https://cdn.aptoide.com/imgs/1/2/e/12efee597500e110fa409eece3f93f42_fgraphic.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Aspen 102.3 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3
 
@@ -2636,6 +2689,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3
 https://01.solumedia.com.ar:8796/stream
 
 #EXTINF:-1 tvg-id="Urbana Play 104.3" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cebcaef4-7090-4893-b340-8aecad1b68bd-profile_image-300x300.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnxvwVEMr2KVfP-vZSm_7gCLuZkgmoJ4WhYw&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Urbana Play 104.3 🇦🇷 
+#EXTVLCOPT:http-user-agent=iPhone
 https://cdn.instream.audio:9660/stream
 
 #EXTINF:-1 tvg-id="Vale 97.5" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_5617_2_29003.png.b66f81ad3042274ed27a569b3a963f47.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpaiEpNY3DiFsMy6IVUtPo2rB4QGCpVV4tNg&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Vale 97.5 🇦🇷
@@ -2654,65 +2708,3 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIO
 #EXTVLCOPT:http-user-agent=iPhone
 http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/oneworldradio.playlist.m3u8
 
-###### CamTV ######
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Botavara Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMBOTAVARA__
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Bunge y El Mar Domo Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMBUNGEYELMA
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Bunge y Libertador Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMBUNGEYLIBE
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Muelle 1 Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMMUELLE1___
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Muelle 2 Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMMUELLE2___
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Rambla 1 Ostende Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMRAMBLA1OST
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Rambla 2 Ostende Pinamar 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAPINAM___CAMRAMBLA2OST
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV El Calafate SC Santa Cruz 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARSCEL_CA___CAMGLCIARPERI
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV El Chaltén SC Santa Cruz
-https://radiosargentina.com.ar/php/artvDI.php?id=ARSCEL_CH___CAMELCHALTEN_
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Las Leñas 🇦🇷
-https://tv.streamcasthd.com:3895/live/laslenaslive.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (Av. 3 y 104) 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAVILLA___CAM104Y3SUR__
-#http://cam104y3.gesell.com.ar/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (La Pinocha) 🇦🇷
-http://camlapinocha.gesell.com.ar/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (Buenos Aires y Playa) 🇦🇷
-http://cambsasyplaya.gesell.com.ar/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (Bosque Historico) 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAVILLA___CAMBOSQUEHIST
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (FARO QUERANDI) 🇦🇷
-https://radiosargentina.com.ar/php/artvDI.php?id=ARBAVILLA___CAMFAROQUERAN
-
-#EXTINF:-1 group-title="WebCams 🇦🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Villa Gesell (MUELLE) 🇦🇷
-https://cammuelle.gesell.com.ar/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇧🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Tabatinga Francis Hotel Mar 🇧🇷
-https://video02.logicahost.com.br/francis/francis/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇧🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Loro Gastrobar (SP) 🇧🇷
-https://video02.logicahost.com.br/curral/curral/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇧🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Pousada Kaliman Ubatuba 🇧🇷
-https://ohxhulxvzr.zoeweb.tv/klmin/klmin.stream/playlist.m3u8
-
-#EXTINF:-1 group-title="WebCams 🇧🇷" tvg-logo="https://www.pngmart.com/files/23/Live-PNG-File.png",CamTV Prainha Quiosque da Filó 🇧🇷
-https://video02.logicahost.com.br/caragua1/caragua1/playlist.m3u8
