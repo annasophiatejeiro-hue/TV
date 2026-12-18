@@ -1,8 +1,8 @@
-#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml.gz;https://www.open-epg.com/files/argentina1.xml;https://www.open-epg.com/files/argentina2.xml;https://www.open-epg.com/files/argentina3.xml;https://www.open-epg.com/files/argentina4.xml;https://iptv-epg.org/files/epg-us.xml;https://www.open-epg.com/files/unitedstates1.xml;https://www.open-epg.com/files/unitedstates2.xml;https://www.open-epg.com/files/unitedstates3.xml;https://iptv-epg.org/files/epg-br.xml;https://www.open-epg.com/files/brazil2.xml;https://www.open-epg.com/files/brazil1.xml;https://www.open-epg.com/files/brazil3.xml;https://iptv-epg.org/files/epg-es.xml;https://iptv-epg.org/files/epg-cl.xml;https://www.open-epg.com/files/chile1.xml;https://iptv-epg.org/files/epg-co.xml;https://www.open-epg.com/files/colombia1.xml;https://www.open-epg.com/files/colombia3.xml;https://iptv-epg.org/files/epg-mx.xml;https://www.open-epg.com/files/mexico2.xml;https://iptv-epg.org/files/epg-gb.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/luisms123/tdt/master/guiacanales.xml;https://github.com/RulexURY/epg/raw/refs/heads/main/epg/github.xml.gz;https://raw.githubusercontent.com/EPGgo/PlayTV/refs/heads/main/grupoiptvlatino.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/tiviepg.xml;https://raw.githubusercontent.com/0uand/iptv-mundial/main/epg/guide.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz" 
+#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml;https://www.open-epg.com/files/unitedstates.xml;https://www.open-epg.com/files/brazil.xml;https://www.open-epg.com/files/spain.xml;https://www.open-epg.com/files/chile.xml;https://www.open-epg.com/files/colombia.xml;https://www.open-epg.com/files/canada.xml;https://www.open-epg.com/files/mexico.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://www.open-epg.com/files/canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz;https://epg.programadorx.cl/mdiaz/gratis.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml;https://iptv-epg.org/files/epg-ar.xml;https://iptv-epg.org/files/epg-br.xml;https://iptv-epg.org/files/epg-ca.xml;https://iptv-epg.org/files/epg-cl.xml;https://iptv-epg.org/files/epg-co.xml;https://iptv-epg.org/files/epg-mx.xml;https://iptv-epg.org/files/epg-us.xml;https://epg.pw/xmltv/epg_GB.xml;https://epg.pw/xmltv/epg_US.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ca.xml.gz" refresh="3600"
 
 ###### SÓLO PARA USO PERSONAL ######
 
-#EXTINF:-1 tvg-id="RADIO ASPEN.ar" tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30" tvg-banner="https://cdn.aptoide.com/imgs/1/2/e/12efee597500e110fa409eece3f93f42_fgraphic.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Aspen 102.3 🇦🇷
+#EXTINF:-1 tvg-id="RadioAspen.ar" tvg-logo="https://play-lh.googleusercontent.com/NnOL-Z4t71cNG_ZDO97NIE_qX14srxwBEPF_9OS2XpU0NxSJhLCto9rL01ar24bif7LMxv9dzgm-o9b6b53K2mI=s0-br30" tvg-banner="https://cdn.aptoide.com/imgs/1/2/e/12efee597500e110fa409eece3f93f42_fgraphic.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Aspen 102.3 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3
 
@@ -18,13 +18,9 @@ https://ice.fabricahost.com.br/radiobahiafm
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/BLUE_FM_100_7AAC.aac
 
-#EXTINF:-1 tvg-id="RADIO CADENA.ar" tvg-logo="https://cdn-1.webcatalog.io/catalog/cadena-3-argentina/cadena-3-argentina-icon.png?v=1720407871560" tvg-banner="https://i.ytimg.com/vi/yEKMEfcVTEg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCq7uKW8V4dDDR1mk9RCrkpvrANzg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Cadena 3 100.5 (Córdoba) 🇦🇷 (Op. 1)
+#EXTINF:-1 tvg-id="RadioCadena.ar" tvg-logo="https://cdn-1.webcatalog.io/catalog/cadena-3-argentina/cadena-3-argentina-icon.png?v=1720407871560" tvg-banner="https://i.ytimg.com/vi/yEKMEfcVTEg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCq7uKW8V4dDDR1mk9RCrkpvrANzg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Cadena 3 100.5 (Córdoba) 🇦🇷 
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO3.mp3
-
-#EXTINF:-1 tvg-id="RADIO CADENA.ar" tvg-logo="https://cdn-1.webcatalog.io/catalog/cadena-3-argentina/cadena-3-argentina-icon.png?v=1720407871560" tvg-banner="https://i.ytimg.com/vi/yEKMEfcVTEg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCq7uKW8V4dDDR1mk9RCrkpvrANzg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Cadena 3 100.5 (Córdoba) 🇦🇷 (Op. 2)
-#EXTVLCOPT:http-user-agent=iPhone
-http://181.209.105.115:2525/play/cadena3/index.m3u8
 
 #EXTINF:-1 tvg-id="Cadena Heat 91.9" tvg-logo="https://www.cadenaheat.com/img/logo-cadena-heat-1.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEFvT1yywDeNMo1ga65TEMu1ZyrVEDEC0WFg&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Cadena Heat 91.9 (Córdoba) 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=iPhone
@@ -34,13 +30,9 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/CADENAHEAT_SC
 #EXTVLCOPT:http-user-agent=iPhone
 https://liveradio.mediainbox.net/fmcordoba.mp3
 
-#EXTINF:-1 tvg-id="Continental 97.3" tvg-logo="https://cdn-profiles.tunein.com/s169661/images/logog.png" tvg-banner="https://i1.sndcdn.com/visuals-000307788128-xgWI1m-t1240x260.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Continental 97.3 (Corrientes) 🇦🇷
-#EXTVLCOPT:http-user-agent=iPhone
-http://turadioenvivo.com:11017/stream
-
 #EXTINF:-1 tvg-id="Delta 90.3" tvg-logo="https://syndicast.co.uk/wp-content/uploads/2025/05/Delta-Radio-partnered-with-Syndicast.png" tvg-banner="https://imgsvr.radiocut.site/get/thumb/900/900/shows_logos/d6/8d/d68d9706-a23b-4a71-805c-67f7456c9d77.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Delta 90.3 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
-https://cdn.instream.audio/:9069/stream
+https://live-ar1.cdnrad.com/hls/radio-1781/live.m3u8
 
 #EXTINF:-1 tvg-id="Disney 91.3" tvg-logo="https://img.radios.com.br/radio/lg/radio12826_1736202852.png" tvg-banner="https://lumiere-a.akamaihd.net/v1/images/16x9_3_5dcc6b36.jpeg?region=0%2C0%2C1920%2C1080" group-title="Radio FM 🇧🇷" user-agent="iPhone",Radio Disney 91.3 🇧🇷
 #EXTVLCOPT:http-user-agent=iPhone
@@ -54,13 +46,9 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/DSPORTSRADIOAAC_SC
 
-#EXTINF:-1 tvg-id="RADIO LA100.ar" tvg-logo="https://cloudfront-arc.cienradios.com/la100/logo/logoog.png" tvg-banner="https://myradioenvivo.ar/public/uploads/radio_img/la-100/fb_cover.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio La 100 99.9 🇦🇷 (Op. 1)
+#EXTINF:-1 tvg-id="RadioLa100.ar" tvg-logo="https://cloudfront-arc.cienradios.com/la100/logo/logoog.png" tvg-banner="https://myradioenvivo.ar/public/uploads/radio_img/la-100/fb_cover.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio La 100 99.9 🇦🇷 
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56AAC.aac
-
-#EXTINF:-1 tvg-id="RADIO LA100.ar" tvg-logo="https://cloudfront-arc.cienradios.com/la100/logo/logoog.png" tvg-banner="https://myradioenvivo.ar/public/uploads/radio_img/la-100/fb_cover.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio La 100 99.9 🇦🇷 (Op. 2)
-#EXTVLCOPT:http-user-agent=iPhone
-https://media425.digitar.net:8221/la100.mp3
 
 #EXTINF:-1 tvg-id="LNPlusMusica1049.ar" tvg-logo="https://masmusica.lanacion.com.ar/assets/img/logo-masmusica.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPZVfmL0oSFpzE_NibgGMIj2giby3zmxbrbQ&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio LN+ música 104.9 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
@@ -77,10 +65,6 @@ https://stream-gtlc.telecentro.net.ar/hls/radiolatinahls/0/playlist.m3u8?uid=0a5
 #EXTINF:-1 tvg-id="Los 40 105.5" tvg-logo="https://player.los40.com.ar/build/assets/los40argentina/img/300x300.png" tvg-banner="https://myradioenvivo.ar/public/uploads/radio_img/los40-argentina/fb_cover.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Los 40 105.5 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
 https://edge01.radiohdvivo.com/los40
-
-##EXTINF:-1 tvg-id="Radio Nacional LT12 Gral. Madariaga 840 AM" tvg-logo="https://iproxy.tvpublica.com.ar/insecure/rs:fit:0:0/plain/https://cdn.radionacional.com.ar/wp-content/uploads/2025/06/LogoRadioNacional3.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyife_J-8c0dj3svrCoFh4ox5_swhSmfIfUg&s" group-title="Radio AM 🇦🇷" user-agent="iPhone",Radio Nacional LT12 Gral. Madariaga 840 (AM) (Paso de los Libres) 🇦🇷
-##EXTVLCOPT:http-user-agent=iPhone
-#http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad43
 
 #EXTINF:-1 tvg-id="Mega 98.3" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2d/MEGA.png/revision/latest?cb=20201007173112" tvg-banner="https://i.ytimg.com/vi/Cw35crdL3yc/maxresdefault.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Mega 98.3 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=iPhone
@@ -102,7 +86,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3
 #EXTVLCOPT:http-user-agent=iPhone
 https://26683.live.streamtheworld.com/FM1041_56AAC.aac
 
-#EXTINF:-1 tvg-id="RADIO MITRE.ar" tvg-logo="https://teatrocolon.org.ar/wp-content/uploads/2023/09/mitre.png" tvg-banner="https://interradial.wordpress.com/wp-content/uploads/2022/05/mitre.png" group-title="Radio AM 🇦🇷" user-agent="iPhone",Radio Mitre 790 (AM) 🇦🇷
+#EXTINF:-1 tvg-id="RadioMitre.ar" tvg-logo="https://teatrocolon.org.ar/wp-content/uploads/2023/09/mitre.png" tvg-banner="https://interradial.wordpress.com/wp-content/uploads/2022/05/mitre.png" group-title="Radio AM 🇦🇷" user-agent="iPhone",Radio Mitre 790 (AM) 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
 https://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56.mp3
 #http://45.188.229.33:8000/play/a1dt/index.m3u8?hls
@@ -115,10 +99,9 @@ https://sa.mp3.icecast.magma.edge-access.net/sc_rad39
 #EXTVLCOPT:http-user-agent=iPhone
 https://wz7.servidoresbrasil.com:8274/stream
 
-#EXTINF:-1 tvg-id="One 103.7" tvg-logo="https://cdn-profiles.tunein.com/s83455/images/logog.png?t=153597" tvg-banner="https://symphonier.com/img/estaciones/radio-one-103-7.png" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio One 103.7 🇦🇷
+#EXTINF:-1 tvg-id="One 103.7" tvg-logo="https://cdn-profiles.tunein.com/s83455/images/logog.png?t=153597" tvg-banner="https://symphonier.com/img/estaciones/radio-one-103-7.png" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio One 103.7 🇦🇷 
 #EXTVLCOPT:http-user-agent=iPhone
-https://one.stweb.tv/one/live/chunks.m3u8?nimblesessionid=58480379
-#https://one.stweb.tv/one/live/playlist.m3u8
+https://one.stweb.tv/one/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Pop Radio 101.5" tvg-logo="https://www.isec.edu.ar/img/egresados/logos/fm-pop-1015.png" tvg-banner="https://radiotv.ar/wp-content/uploads/2025/01/radiopop.jpg" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Pop 101.5 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
@@ -145,7 +128,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOP.mp3
 https://01.solumedia.com.ar:8796/stream
 
 #EXTINF:-1 tvg-id="Urbana Play 104.3" tvg-logo="https://static-cdn.jtvnw.net/jtv_user_pictures/cebcaef4-7090-4893-b340-8aecad1b68bd-profile_image-300x300.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnxvwVEMr2KVfP-vZSm_7gCLuZkgmoJ4WhYw&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Urbana Play 104.3 🇦🇷 
-https://cdn.instream.audio:9660/stream
+#EXTVLCOPT:http-user-agent=iPhone
+https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8
 
 #EXTINF:-1 tvg-id="Vale 97.5" tvg-logo="https://cdn.storage.foromedios.com/gallery/category_2/large.gallery_5617_2_29003.png.b66f81ad3042274ed27a569b3a963f47.png" tvg-banner="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpaiEpNY3DiFsMy6IVUtPo2rB4QGCpVV4tNg&s" group-title="Radio FM 🇦🇷" user-agent="iPhone",Radio Vale 97.5 🇦🇷
 #EXTVLCOPT:http-user-agent=iPhone
