@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml;https://www.open-epg.com/files/unitedstates.xml;https://www.open-epg.com/files/brazil.xml;https://www.open-epg.com/files/spain.xml;https://www.open-epg.com/files/chile.xml;https://www.open-epg.com/files/colombia.xml;https://www.open-epg.com/files/canada.xml;https://www.open-epg.com/files/mexico.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://www.open-epg.com/files/canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/us.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz;https://epg.programadorx.cl/mdiaz/gratis.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml;https://iptv-epg.org/files/epg-ar.xml;https://iptv-epg.org/files/epg-br.xml;https://iptv-epg.org/files/epg-ca.xml;https://iptv-epg.org/files/epg-cl.xml;https://iptv-epg.org/files/epg-co.xml;https://iptv-epg.org/files/epg-mx.xml;https://iptv-epg.org/files/epg-us.xml;https://epg.pw/xmltv/epg_GB.xml;https://epg.pw/xmltv/epg_US.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/us.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/ca.xml.gz" refresh="3600"
+#EXTM3U url-tvg="https://open-epg.com/files/argentina.xml;https://www.open-epg.com/files/unitedstates.xml;https://www.open-epg.com/files/brazil.xml;https://www.open-epg.com/files/spain.xml;https://www.open-epg.com/files/chile.xml;https://www.open-epg.com/files/colombia.xml;https://www.open-epg.com/files/canada.xml;https://www.open-epg.com/files/mexico.xml;https://www.open-epg.com/files/unitedkingdom.xml;https://www.open-epg.com/files/canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/UK.xml;https://puticastillo.github.io/EPGCL/vilma/public/guia-de-programacion.xml;https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/ar.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/gb.xml.gz;https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz;https://alvaldes.github.io/free-tv/guide.xml.gz;https://epg.programadorx.cl/mdiaz/gratis.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Argentina.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Brazil.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Canada.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Chile.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Colombia.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/Mexico.xml;https://raw.githubusercontent.com/cgyegcvcecvoc/PremiumTV/main/EPG/USA.xml;https://iptv-epg.org/files/epg-ar.xml;https://iptv-epg.org/files/epg-br.xml;https://iptv-epg.org/files/epg-ca.xml;https://iptv-epg.org/files/epg-cl.xml;https://iptv-epg.org/files/epg-co.xml;https://iptv-epg.org/files/epg-mx.xml;https://iptv-epg.org/files/epg-us.xml;https://epg.pw/xmltv/epg_GB.xml;https://epg.pw/xmltv/epg_US.xml;https://github.com/matthuisman/i.mjh.nz/raw/master/SamsungTVPlus/all.xml.gz" refresh="3600"
 
 ###### SÓLO PARA USO PERSONAL ######
 
@@ -2410,19 +2410,19 @@ https://lotus.stingray.com/manifest/ose-115ads-montreal/webapp/master.m3u8
 #EXTINF:-1 tvg-id="StingrayHitList.us" tvg-logo="https://i.imgur.com/lgpIwId.png" group-title="Música 🇺🇸",Stingray Hit List 🇺🇸
 https://lotus.stingray.com/manifest/ose-107ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="CABD1200033B1" tvg-chno="4469" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
+#EXTINF:-1 tvg-id="CABD1200033B1-ca" tvg-chno="4469" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇨🇦",Stingray Nothin' But 90s 🇨🇦
 https://jmp2.uk/stvp-CABD1200033B1
 
-#EXTINF:-1 tvg-id="d="USBD350001" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇺🇸",Stingray Nothin' But 90s 🇺🇸
+#EXTINF:-1 tvg-id="d="USBD35000149S-us" tvg-logo="https://i.imgur.com/Tq3I0po.png" group-title="Música 🇺🇸",Stingray Nothin' But 90s 🇺🇸
 https://lotus.stingray.com/manifest/ose-142ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="StingrayPopAdult.us" tvg-logo="https://i.imgur.com/H2ugC9L.png" group-title="Música 🇺🇸",Stingray Pop Adult 🇺🇸
 https://lotus.stingray.com/manifest/ose-104ads-montreal/webapp/master.m3u8
 
-#EXTINF:-1 tvg-id="CABD1200026VA" tvg-logo="tps://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200026VA_20260421T141008SQUARE.png" group-title="Música 🇨🇦",Stingray Remember The '80s 🇨🇦
+#EXTINF:-1 tvg-id="CABD1200026VA-ca" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200026VA_20260421T141008SQUARE.png" group-title="Música 🇨🇦",Stingray Remember The '80s 🇨🇦
 https://jmp2.uk/stvp-CABD1200026VA
 
-#EXTINF:-1 tvg-id="d="USBD330002" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇺🇸",Stingray Remember the 80s 🇺🇸
+#EXTINF:-1 tvg-id="d="USBD3300022QK-us" tvg-logo="https://i.imgur.com/duwc8E8.png" group-title="Música 🇺🇸",Stingray Remember the 80s 🇺🇸
 https://lotus.stingray.com/manifest/ose-128ads-montreal/webapp/master.m3u8
 
 #EXTINF:-1 tvg-id="69c3c6c912e978ee49277dc7" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/thats-60s-uk.png?raw=true" group-title="Música 🇬🇧",That's 60s 🇬🇧 
@@ -2448,23 +2448,23 @@ https://lightning-now90s-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-lightning
 #https://jmp2.uk/plu-6568a78d635c3c0008765f41.m3u8
 #https://lightning-now90s-samsungnz.amagi.tv/playlist720p.m3u8
 
-#EXTINF:-1 tvg-id="5fd7bca3e0a4ee0007a38e8c" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo 2K 🇺🇸
+#EXTINF:-1 tvg-id="5fd7bca3e0a4ee0007a38e8c-us" tvg-logo="https://images.pluto.tv/channels/5fd7bca3e0a4ee0007a38e8c/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo 2K 🇺🇸
 https://jmp2.uk/plu-5fd7bca3e0a4ee0007a38e8c.m3u8
 
-#EXTINF:-1 tvg-id="5f32f26bcd8aea00071240e5" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '70s 🇺🇸
+#EXTINF:-1 tvg-id="5f32f26bcd8aea00071240e5-us" tvg-logo="https://images.pluto.tv/channels/5f32f26bcd8aea00071240e5/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '70s 🇺🇸
 https://jmp2.uk/plu-5f32f26bcd8aea00071240e5.m3u8
 
-#EXTINF:-1 tvg-id="5fd7b8bf927e090007685853" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '80s 🇺🇸
+#EXTINF:-1 tvg-id="5fd7b8bf927e090007685853-us" tvg-logo="https://images.pluto.tv/channels/5fd7b8bf927e090007685853/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '80s 🇺🇸
 https://jmp2.uk/plu-5fd7b8bf927e090007685853.m3u8
 
-#EXTINF:-1 tvg-id="5fd7bb1f86d94a000796e2c2" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '90s 🇺🇸
+#EXTINF:-1 tvg-id="5fd7bb1f86d94a000796e2c2-us" tvg-logo="https://images.pluto.tv/channels/5fd7bb1f86d94a000796e2c2/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo '90s 🇺🇸
 https://jmp2.uk/plu-5fd7bb1f86d94a000796e2c2.m3u8
 
-#EXTINF:-1 tvg-id="64d161c93c785e0008df575e" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Íconos Latinos 🇺🇸
+#EXTINF:-1 tvg-id="64d161c93c785e0008df575e-us" tvg-logo="https://images.pluto.tv/channels/64d161c93c785e0008df575e/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Íconos Latinos 🇺🇸
 https://amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv/playlist.m3u8
 #https://jmp2.uk/plu-64d161c93c785e0008df575e.m3u8
 
-#EXTINF:-1 tvg-id="61d4b38226b8a50007fe03a6" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Retro Rock 🇺🇸
+#EXTINF:-1 tvg-id="61d4b38226b8a50007fe03a6-us" tvg-logo="https://images.pluto.tv/channels/61d4b38226b8a50007fe03a6/colorLogoPNG.png" group-title="Vevo 🇺🇸",Vevo Retro Rock 🇺🇸
 https://jmp2.uk/plu-61d4b38226b8a50007fe03a6.m3u8
 
 ###### STREAM DE RADIOS ######
