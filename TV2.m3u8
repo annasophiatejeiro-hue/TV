@@ -314,6 +314,12 @@ https://nameless-resonance-f644.javimarki.workers.dev/9
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-logo="https://github.com/dvds1151/AR-TV/blob/1fa1197012d99e88de377288070c9a17c3ad6048/icons/02-Canal26.png?raw=true" group-title="Noticias 🇦🇷",Canal 26 🇦🇷 (Op. 5)
 http://jr-flix.alwaysdata.net/streams/rqtvpro.php?p=MTI5IEFSRzogQ2FuYWwgMjYgLyBDYW5hbCAyNiAtIEFyZ2VudGluYQ==&t=p&f=.m3u8
 
+#EXTINF:-1 tvg-id="Caracol.co" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="General 🇨🇴",Caracol TV 🇨🇴 (Op. 1)
+http://181.78.17.228:8081/CARACOL-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Caracol.co" tvg-logo="https://i.imgur.com/WbfdJbk.png" group-title="General 🇨🇴",Caracol TV 🇨🇴 (Op. 2)
+http://181.79.87.131:8000/play/a0f0/index.m3u8
+
 #EXTINF:-1 tvg-id="CarasTV.ar" tvg-logo="https://fotos.perfil.com/2024/03/01/trim/987/555/caras-tv-1763217.jpg" group-title="General 🇦🇷",Caras TV 🇦🇷 (Op. 1)
 https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 
@@ -476,11 +482,6 @@ http://166.1.69.254:8000/play/a0p3/index.m3u8?hls
 http://legacy4k.pro:8000/play/VVZ5gi5T06PqSBqQpmTiZoYjZvnBb2Lv9xWVP_JnClfuIEsGAE3U_lH-I25Yhv_w/m3u8
 
 #EXTINF:-1 tvg-id="DAZNF1.es" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png?raw=true" group-title="Automovilismo 🇪🇸",DAZN F1 🇪🇸 (Op. 3)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:network-caching=1000
-http://31.43.191.125:8080/live/vip2371775319895/9265b2325e78/251.m3u8
-
-#EXTINF:-1 tvg-id="DAZNF1.es" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/dazn-f1-es.png?raw=true" group-title="Automovilismo 🇪🇸",DAZN F1 🇪🇸 (Op. 4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:network-caching=1000
 http://013tv.com:8080/F24657/f44540b5/1672
@@ -757,9 +758,7 @@ http://181.209.38.115:8000/play/a00n/index.m3u8
 
 #EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece 🇦🇷 (Op. 10)
 http://200.50.155.180:8010/play/a0h1y/index.m3u8
-
-#EXTINF:-1 tvg-id="ElTrece.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/eltrece-ar.png?raw=true" group-title="Argentina 🇦🇷",El Trece 🇦🇷 (Op. 11)
-http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/eltrece.playlist.m3u8
+#http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/eltrece.playlist.m3u8
 
 #EXTINF:-1 tvg-id="Encuentro.ar" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/encuentro-ar.png?raw=true" group-title="Argentina 🇦🇷",Encuentro 🇦🇷 (Op. 1)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Web0S; Linux/SmartTV) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/108.0.5359.215 Safari/537.36 LG Browser/8.3.0 
@@ -1602,11 +1601,9 @@ http://186.227.63.210:5000/live/RECORDRJ/playlist.m3u8
 #EXTINF:-1 tvg-id="RecordTVBrasil.br" tvg-logo="https://i.imgur.com/sz9gTTr.png" group-title="Brasil 🇧🇷",RecordTV 🇧🇷 (Op. 4)
 https://net11.sattvgo.com.br/RECORD_SP/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
-#EXTINF:-1 tvg-id="0447" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Deportes 🇺🇸",RedBull TV 🇺🇸 (Op. 1)
+#EXTINF:-1 tvg-id="0447" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Deportes 🇺🇸",RedBull TV 🇺🇸 
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/lgtv/hls/master/playlist.m3u8
-
-#EXTINF:-1 tvg-id="0447" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/international/red-bull-tv-int.png?raw=true" group-title="Deportes 🇺🇸",RedBull TV 🇺🇸 (Op. 2)
-http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/RedBull.playlist.m3u8
+#http://200.80.230.125:5056/Live/19dc598e50936ebefdd1d9ed9e56a297/RedBull.playlist.m3u8
 
 #EXTINF:-1 tvg-id="GloboRJ.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/brazil/globo-br.png?raw=true" group-title="Brasil 🇧🇷",Rede Globo 🇧🇷 (Op. 1)
 #EXTVLCOPT:network-caching=1000
@@ -1985,6 +1982,9 @@ http://190.93.224.42/TNT-SPORTS-2/index.m3u8
 
 #EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 (Op. 3)
 https://nameless-resonance-f644.javimarki.workers.dev/30
+
+#EXTINF:-1 tvg-id="0401" tvg-logo="https://github.com/dvds1151/AR-TV/blob/22cc66e94bdbd51852f892b716eb60f54801f106/icons/07-TNTSports.png?raw=true" group-title="Deportes 🇨🇱",TNT Sports Premium 🇨🇱 (Op. 4)
+http://181.78.79.131:8000/play/a0q9
 
 ##EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-1-uk.png" group-title="Deportes 🇬🇧",TNT Sports 1 🇬🇧
 ##EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML; like Gecko) Chrome/111.0.0.0 Safari/537.36
