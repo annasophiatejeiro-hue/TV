@@ -1364,7 +1364,7 @@ http://181.224.255.210:8001/play/a0rf/index.m3u8?hls
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
 
 #EXTINF:-1 tvg-id="HBOMundi.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-mundi-ar.png?raw=true" group-title="Cine 🇧🇷",HBO Mundi 🇧🇷 (Op. 1)
-https://live.lixe.net/hls/g3/HBO%20FAMILY%20HD%20TV/index.m3u8
+https://live.lixe.net/hls/g3/HBO%20MUNDI%20HD%20TV/index.m3u8
 
 #EXTINF:-1 tvg-id="HBOMundi.br" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/argentina/hbo-mundi-ar.png?raw=true" group-title="Cine 🇧🇷",HBO Mundi 🇧🇷 (Op. 2)
 https://eitvplay.appmembers.com.br/event93/index.m3u8
